@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ralph-loop-patterns"
+version = "0.1.0"
+description = "Single-responsibility hat rotation patterns for builder, writer, and reviewer agent loops"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ralph-loop = "ralph_loop_patterns.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
