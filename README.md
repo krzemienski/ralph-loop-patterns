@@ -1,5 +1,13 @@
 # Ralph Loop Patterns
 
+> Python hat-based execution loops — Ralph orchestrator pattern reference.
+
+Live site: [withagents.dev/posts/post-08-ralph-loop](https://withagents.dev/posts/post-08-ralph-loop)
+Field journal entry: [withagents.dev/posts/post-08-ralph-loop](https://withagents.dev/posts/post-08-ralph-loop)
+
+---
+
+
 Single-responsibility hat rotation patterns for builder, writer, and reviewer agent loops. Each agent wears exactly one hat per iteration, with quality gates between rotations and convergence detection.
 
 ## Quick Start
